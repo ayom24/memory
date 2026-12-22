@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memories</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- شاشة القفل -->
+  <section id="lockScreen" class="lock-screen">
+    <div class="lock-card">
+      <div class="wax-seal" aria-hidden="true">🔒</div>
+      <form id="passcodeForm" class="passcode-form">
+        <input
+          type="password"
+          id="passcodeInput"
+          placeholder="passcode"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="open-btn">OPEN</button>
+        <p id="lockMsg" class="lock-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- الموقع بعد فك القفل -->
+  <main id="memoriesApp" class="memories-app" hidden>
+    <!-- 1. ظرف مفتوح وبطاقة التهنئة -->
+    <section class="envelope-hero">
+      <div class="letter-card">
+        <p class="eyebrow">Happy new year</p>
+        <h1>3amory</h1>
+      </div>
+    </section>
+
+    <!-- 2. ألبوم صور بإطارات دانتيل وقلوب شمعية -->
+    <section class="gallery">
+      <div class="gallery-item">
+        <figure class="photo-frame">
+          <img src="./photo1.jpg" alt="Memory 1" />
+        </figure>
+        <span class="wax-heart" aria-hidden="true"></span>
+      </div>
+
+      <div class="gallery-item">
+        <figure class="photo-frame">
+          <img src="./photo2.jpg" alt="Memory 2" />
+        </figure>
+        <span class="wax-heart" aria-hidden="true"></span>
+      </div>
+      <div class="gallery-item">
+        <figure class="photo-frame">
+          <img src="./memory2.jpeg" alt="Memory 1" />
+        </figure>
+        <span class="wax-heart" aria-hidden="true"></span>
+      </div>
+      <div class="gallery-item">
+        <figure class="photo-frame">
+          <img src="./memory1.jpeg" alt="Memory 1" />
+        </figure>
+        <span class="wax-heart" aria-hidden="true"></span>
+      </div>
+      <div class="gallery-item">
+        <figure class="photo-frame">
+          <img src="./memory3.jpeg" alt="Memory 1" />
+        </figure>
+        <span class="wax-heart" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- 3. رسالة + عداد بدايتنا + مشغل صوتي (كلهم على خلفية الدانتيل) -->
+    <section class="message-section">
+      <div class="message-backdrop">
+        <div class="paper-note" dir="rtl">
+          <p>
+كل سنه وانت اشطر بشمهندس. ربنا يوفقك ف طريقك و اسمع عنك كل حاجه حلوه ذاكر حلو هندسه تقيله وانت قدها ي هندستي المهم ابقي افتكرني بالحلو مش بالوحش انا عارفه انك عمرك ما هتاذيني واي خلاف بينا مكناش قاصدين نأذي بعض و ادعيلي برضو متنسانيش و اهو اول ما اتعلمت اعمل ويب سايت قلت اعملك سربرايز يلا كل سنه وانت كويس و بخير و فرحان ربنا يوفقك ف كل خطواتك. وبجد بتمني بتمني الدنيا تجمعنا ونتقابل صدفه ف اي مكان وهتبقي احلي صدفه, صدقني انا معرفش لي كل مره بقرر اني مكلمكش تاني برجع اكلمك مع اني فعلا اقوي من كدا بكتير انا اتغيرت علي كل الناس و كل واحد بقا يشوف مني معامله جافه و قاسيه اوي بس باجي عندك انت و مش بقدر ابقي قاسيه حقيقي انت ليك مكانه عندي اكبر من ان مجرد خناقات تغيرها فاهمني, انا مش انا بكلم ع حاجه م وجهه نظري عشان متجيش تقولي متجبرنيش ع اي و الكلام الفاضي بتاعك دا انا بكلم عن نفسي و مش مهتمه اعرف وجهه نظرك انا اتعودت اني اعبر عن مشاعري بكل صراحه ف حقيقي انا عمري ما هتمنالك غير كل حاجه حلوه و اتمنالك تقابل واحده تحبك قد الحب الي حبتهولك و صدقني دا هيبقي كفايه و زياده كمان و ساعتها بقا ابقي انت كمان حبها بجد من قلبك و متجرحهاش ولا تخسرها اتفقنا و انا هبعت السايت دا قبل 2027 عشان خلاص ف سنه الجديده زي مقولتلك هغير رقمي و اكونتات كلها هقفلها وحاجه كمان صحيح لما تحب حاجه ف المستقبل شخص او منصب او شغل حارب الدنيا عشان توصله عمر الاختلافات ولا السن كانو نهاية اي حب ف متستغناش عن حاجه حبتها لاي سبب م الاسباب ي عمر , يلا بايااات هندستي.        </div>
+
+        <h2 class="section-title" dir="rtl">بدايه قصه مكملتش</h2>
+        <p class="start-date">♥ 2024-02-11 ♥</p>
+
+        <div class="counter-grid" aria-live="polite">
+          <div class="time-box">
+            <span id="days">0</span>
+            <small>أيام</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>ساعة</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>دقيقة</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>ثانية</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="audio-box">
+        <button id="playBtn" type="button" class="play-btn">press play</button>
+        <p class="audio-caption">the one that sounds like us.</p>
+        <audio id="bgAudio" src="./songg.mp3" preload="metadata"></audio>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
